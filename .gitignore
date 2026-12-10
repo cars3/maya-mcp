@@ -1,0 +1,15 @@
+# secrets
+.env
+maya_mcp/.env
+
+# python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.venv/
+dist/
+build/
+
+# the root .gitignore ignores .env.* ; keep the template
+!.env.example
